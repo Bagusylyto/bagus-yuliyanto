@@ -59,7 +59,7 @@ const portfolio = {
     {
       degree: "DevOps Engineer Bootcamp",
       school: "PT. DumbWays Indonesia Technology",
-      date: "2026",
+      date: "Aug — Oct 2026",
       desc: "Pelatihan intensif: Linux, Docker, CI/CD, Terraform, Ansible, Kubernetes, monitoring.",
     },
   ],
@@ -116,7 +116,7 @@ const portfolio = {
     "Terbuka untuk peluang kerja, kolaborasi, atau sekadar diskusi soal DevOps. Hubungi saya lewat kanal berikut.",
   socials: [
     { type: "linkedin", label: "LinkedIn", handle: "linkedin.com/in/bagusyuliyanto", url: "https://www.linkedin.com/in/bagusyuliyanto" },
-    { type: "email", label: "Email", handle: "bagusylyto@google.com", url: "mailto:bagusylyto@google.com" },
+    { type: "email", label: "Email", handle: "bagusylyto@gmail.com", url: "mailto:bagusylyto@google.com" },
     { type: "github", label: "GitHub", handle: "github.com/bagusylyto", url: "https://github.com/bagusylyto" },
     // { type: "instagram", label: "Instagram", handle: "@username", url: "https://instagram.com/username" },
     // { type: "whatsapp", label: "WhatsApp", handle: "+62 8xx xxxx xxxx", url: "https://wa.me/628xxxxxxxxxx" },
